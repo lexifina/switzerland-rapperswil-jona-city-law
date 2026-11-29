@@ -8,7 +8,7 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Rapperswil Jona: Systematische Sammlung (rapperswil-jona.tlex.ch) · `switzerland/st-gallen/rapperswil-jona/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-11-28 08:13 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-11-29 06:35 UTC**.
 - Vorschriften hier: 90; aktuell gegenüber der Quelle: 90; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 17 der 90 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
 - Nicht veröffentlicht: 5 (hier vorhanden, an der Quelle nicht mehr: 5); ohne Grund: 0.
