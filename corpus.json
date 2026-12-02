@@ -1,0 +1,21 @@
+{
+ "corpus": "ch/st-gallen/rapperswil-jona/acts",
+ "path": "switzerland/st-gallen/rapperswil-jona/acts",
+ "acts": 90,
+ "future_branch": "zukunft",
+ "publisher": "Stadt Rapperswil-Jona, SRS (rapperswil-jona.tlex.ch)",
+ "name": "Rapperswil-Jona (city)",
+ "code": "CH-SG-RAPPERSWIL-JONA",
+ "language": "de",
+ "coverage": "90 acts, 109 dated versions from 1973-03-01 to 2026-09-01",
+ "history": "in-force",
+ "history_from": "1973-03-01",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Stadt Rapperswil-Jona, SRS (rapperswil-jona.tlex.ch).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
+ }
+}
