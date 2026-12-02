@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Rapperswil Jona: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-01 06:46 UTC, Rapperswil Jona: Systematische Sammlung (rapperswil-jona.tlex.ch): 23 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 6 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-02 06:20 UTC, Rapperswil Jona: Systematische Sammlung (rapperswil-jona.tlex.ch): 26 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 7 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Rapperswil Jona: Systematische Sammlung (rapperswil-jona.tlex.ch)](https://rapperswil-jona.tlex.ch/) | `<act>/` | täglich | 2026-12-01 06:46 UTC | keine Änderung | beobachtet |
+| [Rapperswil Jona: Systematische Sammlung (rapperswil-jona.tlex.ch)](https://rapperswil-jona.tlex.ch/) | `<act>/` | täglich | 2026-12-02 06:20 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 06:20](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261202t062026z) | lexwork-rapperswil-jona-city | 26 | 0 | 0 | 0 | 7 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-01 06:46](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261201t064611z) | lexwork-rapperswil-jona-city | 23 | 0 | 0 | 0 | 6 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-30 06:42](checks/2026-11.md#ch-lexwork-rapperswil-jona-city-20261130t064208z) | lexwork-rapperswil-jona-city | 37 | 0 | 0 | 0 | 5 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-29 06:35](checks/2026-11.md#ch-lexwork-rapperswil-jona-city-20261129t063510z) | lexwork-rapperswil-jona-city | 42 | 0 | 0 | 0 | 5 (0) | keine Änderung `verify-differ` | — |
