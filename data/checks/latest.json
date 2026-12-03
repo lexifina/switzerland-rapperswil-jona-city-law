@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:36:38Z",
+ "generated": "2026-12-03T06:26:32Z",
  "latest": {
   "lexwork-rapperswil-jona-city|switzerland/st-gallen/rapperswil-jona/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 90,
     "source_in_scope": 90
    },
-   "check_id": "ch-lexwork-rapperswil-jona-city-20261202T062026Z",
+   "check_id": "ch-lexwork-rapperswil-jona-city-20261203T061011Z",
    "commits": null,
    "corpus": "switzerland/st-gallen/rapperswil-jona/acts",
    "error": null,
-   "finished": "2026-12-02T06:20:57Z",
+   "finished": "2026-12-03T06:10:44Z",
    "flags": [
     {
      "detail": "5 of 23 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 7,
+   "gap": 6,
    "note": "rapperswil-jona.tlex.ch: index of 95 acts (95 in force); held 90; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 5 published only as PDF; 18 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "95 entries, 95 in force (rapperswil-jona.tlex.ch)",
    "source": "lexwork-rapperswil-jona-city",
-   "started": "2026-12-02T06:20:26Z",
+   "started": "2026-12-03T06:10:11Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
