@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:24:21Z",
+ "generated": "2026-12-10T00:55:28Z",
  "latest": {
   "lexwork-rapperswil-jona-city|switzerland/st-gallen/rapperswil-jona/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 90,
     "source_in_scope": 90
    },
-   "check_id": "ch-lexwork-rapperswil-jona-city-20261209T160905Z",
+   "check_id": "ch-lexwork-rapperswil-jona-city-20261210T003925Z",
    "commits": null,
    "corpus": "switzerland/st-gallen/rapperswil-jona/acts",
    "error": null,
-   "finished": "2026-12-09T16:09:35Z",
+   "finished": "2026-12-10T00:39:56Z",
    "flags": [
     {
-     "detail": "5 of 22 texts differ from the source",
+     "detail": "5 of 23 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "95 entries, 95 in force (rapperswil-jona.tlex.ch)",
    "source": "lexwork-rapperswil-jona-city",
-   "started": "2026-12-09T16:09:05Z",
+   "started": "2026-12-10T00:39:25Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -79,7 +79,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 18,
-    "versions_checked": 22,
+    "versions_checked": 23,
     "versions_differ": 5
    }
   }
