@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Rapperswil Jona: systematic collection (rapperswil-jona.tlex.ch) · `switzerland/st-gallen/rapperswil-jona/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-09 16:09 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-10 00:39 UTC**.
 - Acts held here: 90; current at the source: 90; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 18 of the 90 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 6 (held here, no longer at the source: 5, in force later: 1); with no reason: 0.
