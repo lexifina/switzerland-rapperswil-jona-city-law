@@ -1,48 +1,25 @@
 {
- "generated": "2026-12-10T00:55:28Z",
+ "generated": "2026-12-11T15:09:34Z",
  "latest": {
   "lexwork-rapperswil-jona-city|switzerland/st-gallen/rapperswil-jona/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 18,
-    "current": 90,
-    "gone": 0,
-    "held": 90,
-    "not_at_source": 5,
-    "out_of_scope": 0,
-    "pending": 0,
-    "repo": 90,
-    "source_in_scope": 90
-   },
-   "check_id": "ch-lexwork-rapperswil-jona-city-20261210T003925Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-rapperswil-jona-city-20261211T150655Z",
    "commits": null,
    "corpus": "switzerland/st-gallen/rapperswil-jona/acts",
-   "error": null,
-   "finished": "2026-12-10T00:39:56Z",
-   "flags": [
-    {
-     "detail": "5 of 23 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
-   "gap": 6,
-   "note": "rapperswil-jona.tlex.ch: index of 95 acts (95 in force); held 90; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 5 published only as PDF; 18 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "error": "RuntimeError: switzerland-rapperswil-jona-city-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:56Z",
+   "flags": [],
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 26,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -50,38 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "95 entries, 95 in force (rapperswil-jona.tlex.ch)",
+   "snapshot": null,
    "source": "lexwork-rapperswil-jona-city",
-   "started": "2026-12-10T00:39:25Z",
+   "started": "2026-12-11T15:06:55Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 1,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [
-     "1.7-1 (1-7-1): 2023-01-01",
-     "1.7-1.1 (1-7-1-1): 2023-01-09",
-     "1.7-1.2 (1-7-1-2): 2022-06-07",
-     "1.7-1.3 (1-7-1-3): 2023-10-01",
-     "7.3-4.1 (7-3-4-1): 2024-01-01"
-    ],
-    "held": 90,
-    "method": "each act compared this check (18 of 90: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rapperswil-jona.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
-    "ok": false,
-    "swept": 18,
-    "versions_checked": 23,
-    "versions_differ": 5
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
