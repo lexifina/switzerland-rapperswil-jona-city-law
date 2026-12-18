@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:10:58Z",
+ "generated": "2026-12-18T23:42:57Z",
  "latest": {
   "lexwork-rapperswil-jona-city|switzerland/st-gallen/rapperswil-jona/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-rapperswil-jona-city-20261217T150717Z",
+   "check_id": "ch-lexwork-rapperswil-jona-city-20261218T233943Z",
    "commits": null,
    "corpus": "switzerland/st-gallen/rapperswil-jona/acts",
    "error": "RuntimeError: switzerland-rapperswil-jona-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:07:19Z",
+   "finished": "2026-12-18T23:39:44Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-rapperswil-jona-city",
-   "started": "2026-12-17T15:07:17Z",
+   "started": "2026-12-18T23:39:43Z",
    "unexplained": 0,
    "verify": null
   }
