@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Rapperswil Jona: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-21 15:07 UTC, Rapperswil Jona: Systematische Sammlung (rapperswil-jona.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-22 15:07 UTC, Rapperswil Jona: Systematische Sammlung (rapperswil-jona.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t150736z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t141010z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t130950z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 12:09](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t120949z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 11:10](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t111019z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 10:10](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t101005z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 09:10](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t091006z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 08:09](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t080952z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-22 05:19](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261222t051959z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 15:07](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261221t150702z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 14:07](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261221t140709z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-21 13:07](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261221t130700z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
