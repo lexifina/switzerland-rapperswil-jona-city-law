@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Rapperswil Jona only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:07 UTC, Rapperswil Jona: systematic collection (rapperswil-jona.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:07 UTC, Rapperswil Jona: systematic collection (rapperswil-jona.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270102t150726z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270102t140746z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270102t130708z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270102t120909z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270102t110640z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270102t100645z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270102t080803z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270102t050045z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270101t140837z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270101t130748z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270101t120729z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270101t110725z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270101t100728z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270101t090735z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270101t080730z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-rapperswil-jona-city-20270101t051950z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261231t110958z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261231t051724z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261229t150713z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261229t140720z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261229t130719z) | lexwork-rapperswil-jona-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:18](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261206t061806z) | lexwork-rapperswil-jona-city | 25 | 0 | 0 | 0 | 6 (0) | no change `verify-differ` | — |
 | [2026-12-05 06:08](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261205t060812z) | lexwork-rapperswil-jona-city | 26 | 0 | 0 | 0 | 6 (0) | no change `verify-differ` | — |
 | [2026-12-04 06:14](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261204t061410z) | lexwork-rapperswil-jona-city | 26 | 0 | 0 | 0 | 7 (0) | no change `verify-differ` | — |
-| [2026-12-03 06:10](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261203t061011z) | lexwork-rapperswil-jona-city | 26 | 0 | 0 | 0 | 6 (0) | no change `verify-differ` | — |
-| [2026-12-02 06:20](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261202t062026z) | lexwork-rapperswil-jona-city | 26 | 0 | 0 | 0 | 7 (0) | no change `verify-differ` | — |
-| [2026-12-01 06:46](checks/2026-12.md#ch-lexwork-rapperswil-jona-city-20261201t064611z) | lexwork-rapperswil-jona-city | 23 | 0 | 0 | 0 | 6 (0) | no change `verify-differ` | — |
-| [2026-11-30 06:42](checks/2026-11.md#ch-lexwork-rapperswil-jona-city-20261130t064208z) | lexwork-rapperswil-jona-city | 37 | 0 | 0 | 0 | 5 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
